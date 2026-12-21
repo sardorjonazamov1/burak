@@ -8,3 +8,9 @@ console.log(currentTime);
 
 // const person: string = "Martin";
 // const count: number = 100;
+
+// Architectual Pattern: BACKEND - MVC, DEPENDENCY INJECTION.  FRONTEND - MVP
+//MVC = Model View Controller
+
+// Design Pattern: MIDDLEWARE, DECOTAR
+
