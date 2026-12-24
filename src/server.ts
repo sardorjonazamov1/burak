@@ -8,14 +8,15 @@
 // Design Pattern: MIDDLEWARE, DECOTAR
 
 import dotenv from "dotenv";
-dotenv.config();
+import mongoose from "mongoose";
+import app from "./app";
 //console.log("port:", process.env.PORT)
 
 //console.log(process.env.MONGO_URL);
 // CLUSTER => DATABASE => COLLECTION => DOCUMENT
 
-import mongoose from "mongoose";
-import app from "./app";
+
+dotenv.config();
 mongoose.connect(process.env.MONGO_URL as string, {})
 .then((data) => {
     console.log("MongoDB cennection is successfull!");
