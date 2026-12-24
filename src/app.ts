@@ -1,5 +1,6 @@
 import express from "express";
 import path from "path";
+import router from "./router";
 /** 1- ENTRANCE **/
 const app = express();
 app.use(express.static(path.join(__dirname,"public")));
@@ -11,6 +12,10 @@ app.set("view", path.join(__dirname, "views"));
 app.set("view engine", "ejs");
 
 /** 4- ROUTERS **/
+app.use("/", router); // Middleware DP
 
 
 export default app; // module.exports = app;
+
+
+//MODEL - SCHEME(WORKS WITH THE DATABASE) AND SERVICE(WORKS WITH THE CONTROLLER)
