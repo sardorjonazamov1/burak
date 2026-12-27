@@ -9,7 +9,7 @@ export interface Member{
   memberPassword ?: string;
   memberAddress?: string;
   memberDesc?: string;
-  memberImg?: string;
+  memberImage?: string;
   memberPoints: number;
   createdAt: Date;
   updatedAt: Date;
@@ -24,6 +24,6 @@ export interface MemberInput {
   memberPassword: string;
   memberAddress?: string;
   memberDesc?: string;
-  memberImg?: string;
+  memberImage?: string;
   memberPoints?: number;
 }

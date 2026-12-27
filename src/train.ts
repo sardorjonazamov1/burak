@@ -1,3 +1,15 @@
+const double = (n: number) => n * 2;  // fix this first
+const addOne = (n: number) => n + 1;
+
+function changeAll(numbers:number[], fn:(n: number) => number): number[] {
+  return numbers.map(fn);
+
+}
+
+console.log(changeAll([1, 2, 3], double));  // [ 2, 4, 6 ]
+console.log(changeAll([1, 2, 3], addOne));  // [ 2, 3, 4 ]
+console.log(changeAll([], double));         // []
+
 // MITASK - O
 //MASALA SHARTI
 
