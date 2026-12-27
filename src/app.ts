@@ -29,7 +29,12 @@ app.set("view engine", "ejs");
 app.use("/admin", routerAdmin)  // BSSR: EJS
 app.use("/", router);           // Middleware DP | SPA: REACT
 
-
+/*
+ Traditional API
+ Rest API
+ GraphQL API
+ ...
+*/
 export default app; // module.exports = app;
 
 
