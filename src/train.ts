@@ -1,3 +1,22 @@
+// MITASK - O
+//MASALA SHARTI
+
+/* 
+Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
+Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+
+MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+*/
+function calculateSumOfNumbers(value: any[]): number {
+    let num = 0;
+    value.forEach((item) => {
+        if(typeof item === "number"){
+            num = num + item;
+        }
+    })
+    return num;
+}
+console.log(calculateSumOfNumbers([10, "10", {son: 10}, true, 35, 20]));
 // MITASK - N
 //MASALA SHARTI
 
@@ -10,13 +29,13 @@
 /* interface Palindrom {
     str: string;
 } */
-function palindromCheck(str:string):boolean{
+/* function palindromCheck(str:string):boolean{
     return str === str.split("").reverse().join("");
 }
 console.log(palindromCheck("dad"));  
 console.log(palindromCheck("son"));  
 console.log(palindromCheck("mom"));  
-
+ */
 
 
 // MITASK - L
