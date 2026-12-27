@@ -1,7 +1,7 @@
 import express from "express";
 import path from "path";
 import router from "./router";
-import routerAdmin from "./routerAdmin";
+import routerAdmin from "./router-admin";
 import morgan from "morgan";  // type ga bogliq package ham kk
 import { MORGAN_FORMAT } from "./libs/config";
 /** 1- ENTRANCE **/
@@ -15,10 +15,11 @@ app.use(morgan(MORGAN_FORMAT));
    - Naming Standards:
       Cammel Case - function, method, variable
       Pascal case - class
-      Kebab Case - folder
+      Kebab Case - folder, file
       Snake Case - css
    - Error-Handling Standards
 */
+
 /** 2- SESSION **/
 /** 3- VIEWS **/
 app.set("view", path.join(__dirname, "views"));
