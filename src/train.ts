@@ -1,14 +1,23 @@
-const double = (n: number) => n * 2;  // fix this first
-const addOne = (n: number) => n + 1;
+// TASK P:
+//MASALA SHARTI
+//Parametr sifatida yagona object qabul qiladigan function yozing.
+//Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
 
-function changeAll(numbers:number[], fn:(n: number) => number): number[] {
-  return numbers.map(fn);
+//MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
-}
+//MASALA IZOHI:
 
-console.log(changeAll([1, 2, 3], double));  // [ 2, 4, 6 ]
-console.log(changeAll([1, 2, 3], addOne));  // [ 2, 3, 4 ]
-console.log(changeAll([], double));         // []
+function objectToArray<T>(obj: Record<string, T>): [string, T][] {
+  const result: [string, T][] = [];
+
+  for (const key of Object.keys(obj)) {
+    result.push([key, obj[key]]);
+  }
+
+  return result;
+};
+
+console.log(objectToArray( {a: 10, b: 20}));  
 
 // MITASK - O
 //MASALA SHARTI
@@ -19,7 +28,7 @@ Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
 
 MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
 */
-function calculateSumOfNumbers(value: any[]): number {
+/* function calculateSumOfNumbers(value: any[]): number {
     let num = 0;
     value.forEach((item) => {
         if(typeof item === "number"){
@@ -28,7 +37,7 @@ function calculateSumOfNumbers(value: any[]): number {
     })
     return num;
 }
-console.log(calculateSumOfNumbers([10, "10", {son: 10}, true, 35, 20]));
+console.log(calculateSumOfNumbers([10, "10", {son: 10}, true, 35, 20])); */
 // MITASK - N
 //MASALA SHARTI
 

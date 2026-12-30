@@ -41,7 +41,7 @@ restaurantController.getSignup = (req: Request, res: Response) => {
 restaurantController.processLogin = async (req: Request, res: Response) => {
     try {
         console.log("processLogin");
-        console.log(req.body)
+        console.log(req.body);
         const input:LoginInput = req.body;
 
         const memberService = new MemberService();
