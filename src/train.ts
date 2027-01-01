@@ -1,3 +1,26 @@
+// TASK Q:
+//MASALA SHARTI:
+/* 
+Shunday function yozing, u 2 ta parametrga ega bo'lib
+birinchisi object, ikkinchisi string bo'lsin.
+Agar qabul qilinayotgan ikkinchi string, objectning
+biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+
+MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+ */
+//MASALA IZOHI:
+
+function hasProperty(obj: object, str: string): boolean {
+  return Object.keys(obj).includes(str);
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "color"));
+
+
+
+
 // TASK P:
 //MASALA SHARTI
 //Parametr sifatida yagona object qabul qiladigan function yozing.
@@ -6,7 +29,7 @@
 //MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 //MASALA IZOHI:
-
+/* 
 function objectToArray<T>(obj: Record<string, T>): [string, T][] {
   const result: [string, T][] = [];
 
@@ -18,7 +41,7 @@ function objectToArray<T>(obj: Record<string, T>): [string, T][] {
 };
 
 console.log(objectToArray( {a: 10, b: 20}));  
-
+ */
 // MITASK - O
 //MASALA SHARTI
 
