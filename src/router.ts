@@ -3,5 +3,8 @@ const router = express.Router();
 import memberController from "./controllers/member.controller";
 
 // for REACT connection
-
+router
+  .post("/login", memberController.login);
+router
+  .post("/signup", memberController.signup);
 export default router;
